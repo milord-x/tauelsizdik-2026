@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="kk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#061321">
+  <meta name="description" content="Тәуелсіздік күніне арналған интерактивті зияткерлік ойын. Ел тарихының 15 белесі, үш тарау және болашаққа ортақ қадам.">
+  <title>Тәуелсіздік — өткеннен болашаққа</title>
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Мазмұнға өту</a>
+  <div class="atmosphere" aria-hidden="true"><div class="atmosphere-light"></div><div class="stars"></div><div class="grain"></div></div>
+  <header class="site-header">
+    <button class="wordmark" id="home-button" aria-label="Басты бет">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="8"/><circle cx="24" cy="24" r="14"/><path d="M24 2v7m0 30v7M2 24h7m30 0h7M8.4 8.4l5 5m21.2 21.2 5 5M8.4 39.6l5-5m21.2-21.2 5-5"/><path d="M16 24h16M24 16v16"/></svg>
+      <span>Тәуелсіздік<span class="wordmark-sub">Өткеннен болашаққа</span></span>
+    </button>
+    <div class="header-date"><span>16 желтоқсан</span><span class="date-year">2026</span></div>
+    <nav class="utility-nav" aria-label="Көрсету баптаулары">
+      <button class="icon-button" id="sound-button" aria-label="Дыбысты қосу" aria-pressed="false" title="Дыбыс"></button>
+      <button class="icon-button" id="motion-button" aria-label="Қимылды азайту" aria-pressed="false" title="Анимация"></button>
+      <button class="icon-button" id="fullscreen-button" aria-label="Толық экран" title="Толық экран"></button>
+      <button class="icon-button" id="help-button" aria-label="Ойын ережелері" title="Ережелер"></button>
+    </nav>
+  </header>
+  <main id="main" tabindex="-1"></main>
+  <footer class="site-footer"><span class="footer-caption">Тарихты таны. Болашақты құр.</span><span class="footer-right">Қазақстан <span class="footer-sun" aria-hidden="true">✦</span> 1991 — 2026</span></footer>
+  <dialog id="modal" aria-labelledby="modal-title"><div class="modal-shell"><button class="modal-close icon-button" aria-label="Жабу"></button><div id="modal-content"></div></div></dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div id="announcement" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></div>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "name": "tauelsizdik-2026",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build-offline.mjs",
+    "dev": "python3 -m http.server 4176 --bind 0.0.0.0 --directory dist",
+    "test": "node --test tests/*.test.mjs"
+  }
+}
